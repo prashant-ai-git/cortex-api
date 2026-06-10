@@ -1,0 +1,14 @@
+{
+  "query": "What are the refund policies for enterprise customers?",
+  "columns": ["doc_id", "content", "category", "region"],
+  "filter": {
+    "@and": [
+      { "@eq": { "category": "policy" } },
+      { "@gte": { "date_created": "2024-01-01" } }
+    ]
+  },
+  "limit": 10,
+  "experimental": {
+    "returnQueryId": true
+  }
+}
